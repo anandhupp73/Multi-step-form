@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+    body{
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:  hsl(218, 100%, 97%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container{
+      display: flex;
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 900px;
+      height: 550px;
+      max-width: 100%;
+      padding: 15px;
+    }
+    .sidebar{
+      width: 30%;
+      background: url('assets/images/bg-sidebar-desktop.svg') no-repeat bottom center/cover;
+      color: #fff;
+      padding: 40px 20px;
+      position: relative;
+      border-radius: 6px;
+    }
+    .steps{
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .step{
+      display: flex;
+      align-items: center;
+      gap:15px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .step-circle{
+      width: 35px;
+      height: 35px;
+      border-radius: 50%;
+      border: 2px solid #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .step:hover .step-circle{
+      background: #fff;
+      color: #4a3aff;
+    }
+    .step-text{
+      /* font-size: 14px; */
+      text-transform: uppercase;
+    }
+    .step-text .st{
+      font-size: 10px;
+      margin-bottom: 5px;
+      color: hsl(231, 11%, 63%);
+    }
+    .step-text .s-content{
+      font-size: 14px;
+      font-weight: bold;
+    }
+    form{
+      display: flex;
+      flex-direction: column;
+    }
+    .form-section{
+      flex: 1;
+      padding: 40px 80px 0 80px;
+    }
+    .form-section h2{
+      margin-top: -2px;
+      margin-bottom: 8px;
+      color: #002147;
+    }
+    .form-section p{
+      font-size: 14px;
+      color: #888;
+      margin-bottom: 25px;
+    }
+    label {
+      display: block;
+      font-weight: bold;
+      margin: 10px 0 5px;
+    }
+    input{
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      margin-bottom: 20px;
+    }
+    button{
+      background: #002147;
+      color: #fff;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 6px;
+      cursor: pointer;
+      transition: 0.3s;
+      align-self: flex-end;
+      margin-top: 60px;
+    }
+    button:hover{
+      background: #4a3aff;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <!-- left-sidebar -->
+    <div class="sidebar">
+      <!-- <img src="assets/images/bg-sidebar-desktop.svg" alt="img"> -->
+      <div class="steps">
+        <div class="step">
+          <div class="step-circle">1</div>
+          <div class="step-text">
+            <div class="st">Step 1</div>
+            <div class="s-content">Your info</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-circle">2</div>
+          <div class="step-text">
+            <div class="st">Step 2</div>
+            <div class="s-content">Select Plan</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-circle">3</div>
+          <div class="step-text">
+            <div class="st">Step 3</div>
+            <div class="s-content">Add-ons</div>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-circle">4</div>
+          <div class="step-text">
+            <div class="st">Step 4</div>
+            <div class="s-content">Summary</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Right form -->
+    <div class="form-section">
+      <h2>Personal info</h2>
+      <p>Please provide your name, email address, and phone number.</p>
+
+      <form action="">
+        <label for="name">Name</label>
+        <input type="text" id="name" placeholder="e.g. Stephen King">
+
+        <label for="email">Email Address</label>
+        <input type="text" id="email" placeholder="e.g. stephenking@lorem.com">
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" placeholder="e.g. +1 234 567 890">
+
+        <button type="submit">Next Step</button>
+      </form>
+    </div>
+  </div>
+</body>
+
+</html>
